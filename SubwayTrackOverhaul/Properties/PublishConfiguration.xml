@@ -1,0 +1,94 @@
+﻿<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="Subway Track Overhaul - Train Style" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="Replaces vanilla third-rail subway tracks and underground station tunnels with overhead-catenary train track visuals." />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<LongDescription>
+		### Overview
+		**Subway Track Overhaul - Train Style** replaces vanilla subway track visuals (with third rail) with vanilla train track visuals (without third rail, featuring overhead catenary poles and ballasted tracks).
+		It is ideal for unifying track visuals when running through-services between train and subway lines using the **Metro Train Through Service (MTTS2)** mod (MTTS2 is **not** required; this mod works standalone).
+
+		### What Gets Replaced
+		- Replaces all vanilla subway tracks with vanilla train track visuals.
+		- Underground tunnels are also replaced, updating tunnel walls and ceilings to match train tunnel interiors.
+		- Underground station tracks are replaced as well—affecting both vanilla subway stations and custom station mods that use vanilla subway tracks.
+		- Purely visual modification: existing subway networks and routes will not be broken.
+
+		### How to Use
+		Simply enable the mod in your playset and load your savegame.
+
+		### Notes
+		- Custom subway tracks added by other mods are **not** replaced.
+		- Because the replacement applies globally across the map, if you want to keep third-rail subway lines alongside overhead-catenary lines, we recommend combining this mod with custom third-rail subway track mods.
+		- Unloading/disabling this mod restores the original vanilla subway visuals.
+
+		### Cautions
+		- Connecting to custom track assets from other mods may not display properly in some cases.
+		- Certain custom station mods may experience interior visual glitches.
+		- Backing up your savegame before applying is recommended just in case.
+		- This mod alone does **not** allow direct track connections between train and subway tracks (subscribe to **MTTS2** if you need direct connections).
+
+		### Development
+		This mod was created with assistance from Gemini. Mod design and playtesting were done by the author, with Gemini assisting in coding.
+
+		### Bug Reports &amp; Feedback
+		If you encounter any issues or visual glitches, please feel free to report them via **GitHub Issues**. Including details on how it occurred along with your `Modding.log` / `Player.log` will greatly help in identifying the cause.
+
+		---
+
+		### 概要
+		「Subway Track Overhaul - Train Style」は、地下鉄（Subway）のバニラ線路（第三軌条あり）をTrainバニラ線路の見た目（第三軌条無し・架線付き）に置き換えるMODです。
+		「Metro Train Through Service」（MTTS2）MODで鉄道と地下鉄を直通運転させる際に見た目を統一できます（MTTS2は必須MODではなく、当MOD単体で動作します）。
+
+		### 置き換えについて
+		- バニラSubway線路をすべてバニラTrain線路の見た目にします。
+		- トンネル内も置き換え対象で、内装がTrain仕様の壁と天井に置き換わります。
+		- 駅部分も置き換わります。バニラ地下鉄駅だけでなく、バニラSubway線路を使用している駅MODの線路部も置き換えます。
+		- 線路の見た目を置き換えるのみで、既存の地下鉄ネットワークを壊すことはありません。
+
+		### 使い方
+		MODを有効化した状態でセーブデータを読み込むだけです。
+
+		### 備考
+		- MODのSubwayレールは置き換えません。
+		- 置き換えはマップ全域で一括して行われるため、第三軌条の地下鉄路線も運用したい場合はMODのSubwayレールと併用いただくことをおすすめします。
+		- 当MODをアンロードすると元のバニラの見た目に戻ります。
+
+		### 注意点
+		- アセットMODの線路と接続した際に正常に動作しない場合があります。
+		- 駅MODによっては、内装の表現が崩れてしまう場合があります。
+		- 念のため置き換え前にセーブデータのバックアップをすることをおすすめします。
+		- 当MODのみではTrain線路と直接接続はできません（MTTS2のサブスクライブも必要です）。
+
+		### 開発について
+		当MODはGeminiの支援を受けて制作しました。MOD設計と動作テストを当方で行い、Geminiをコーディング支援で使用しています。
+
+		### 不具合報告・フィードバック
+		不具合や動作の不安定な点を見つけた場合は、GitHub Issues までお気軽にご報告ください。その際、発生状況や `Modding.log` / `Player.log` を添えていただけると原因の特定がスムーズになり助かります。
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="Properties/Screenshot1.png" />
+	<Screenshot Value="Properties/Screenshot2.png" />
+	<!--Tag, can be set multiple times-->
+	<Tag Value="Code Mod" />
+	<Tag Value="Transportation" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="" />
+	<!--Version of the mod-->
+	<ModVersion Value="1.0.0" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.7.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="" />
+	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog Value="Initial release." />
+	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
+	<ExternalLink Type="github" Url="https://github.com" />
+</Publish>
